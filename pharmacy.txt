@@ -1,0 +1,24 @@
+Pharmacy Home-Delivery Booking - SAMPLE DATA ONLY (made-up records)
+SLOT|slot_id|slot_time (YYYY-MM-DD HH:MM)|capacity|booked
+BOOKING|booking_id|customer|medicine|amount (Rs)|slot_id|status|refund (Rs)
+status: Booked / Packed / Out for Delivery / Delivered / Opened / Cancelled
+SLOT|S1|2026-12-08 10:00|3|2
+SLOT|S2|2026-12-10 09:00|2|2
+SLOT|S3|2026-12-10 14:00|3|2
+SLOT|S4|2026-12-10 18:00|3|1
+SLOT|S5|2026-12-11 11:00|3|2
+SLOT|S6|2026-12-11 17:00|2|1
+SLOT|S7|2026-12-12 10:00|3|1
+BOOKING|B101|Ravi Kumar|Paracetamol 500mg x2|120.00|S2|Out for Delivery|0.00
+BOOKING|B102|Sita Devi|Cough Syrup 100ml|95.00|S2|Packed|0.00
+BOOKING|B103|Anil Reddy|Vitamin C Tablets x30|240.00|S3|Packed|0.00
+BOOKING|B104|Lakshmi Rao|Antacid Gel 200ml|150.00|S3|Booked|0.00
+BOOKING|B105|Kiran Babu|Bandage Pack + Dettol|310.00|S4|Booked|0.00
+BOOKING|B106|Meena Sharma|Cetirizine 10mg x10|60.00|S5|Booked|0.00
+BOOKING|B107|Suresh Naidu|Glucose Test Strips x25|450.00|S5|Booked|0.00
+BOOKING|B108|Padma Priya|ORS Sachets x6|90.00|S1|Delivered|0.00
+BOOKING|B109|Rahul Verma|Pain Relief Gel 30g|180.00|S1|Opened|0.00
+BOOKING|B110|Divya Teja|Multivitamin x60|520.00|S6|Booked|0.00
+BOOKING|B111|Mohan Das|Thermometer + Mask Pack|275.00|S7|Booked|0.00
+BOOKING|B112|Geeta Nair|Eye Drops 10ml|130.00|-|Cancelled|130.002
+
